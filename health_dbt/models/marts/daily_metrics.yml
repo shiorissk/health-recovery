@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: daily_metrics
+    columns:
+      - name: date
+        data_tests:
+          - unique
+          - not_null

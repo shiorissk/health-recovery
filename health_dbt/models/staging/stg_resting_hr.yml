@@ -1,0 +1,11 @@
+version: 2
+models:
+  - name: stg_resting_hr
+    columns:
+      - name: date
+        data_tests:
+          - unique
+          - not_null
+      - name: resting_hr
+        data_tests:
+          - not_null

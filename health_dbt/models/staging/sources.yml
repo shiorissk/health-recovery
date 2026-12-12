@@ -4,3 +4,4 @@ sources:
     schema: main
     tables:
       - name: raw_resting_hr
+      - name: raw_hrv
