@@ -5,3 +5,4 @@ sources:
     tables:
       - name: raw_resting_hr
       - name: raw_hrv
+      - name: raw_daily_trimp
